@@ -28,15 +28,6 @@ import { BlogsModule } from './blogs/blogs.module';
             };
           },
         },
-        'subscriptions-transport-ws': {
-          onConnect: (connectionParams: any) => {
-            const authHeader = connectionParams?.authorization || '';
-
-            return {
-              authorization: authHeader,
-            };
-          },
-        },
       },
       context: ({ req, connection, connectionParams, extra }) => {
         if (connection) {

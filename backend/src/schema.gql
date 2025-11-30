@@ -31,10 +31,7 @@ type AuthResponse {
 }
 
 type Query {
-  users: [User!]!
-  user(id: Float!): User
   blogs: [Blog!]!
-  blog(id: Float!): Blog
 }
 
 type Mutation {

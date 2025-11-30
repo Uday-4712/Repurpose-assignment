@@ -27,11 +27,4 @@ export class BlogsService {
       order: { createdAt: 'DESC' },
     });
   }
-
-  async findOne(id: number): Promise<Blog | undefined> {
-    return await this.blogsRepository.findOne({
-      where: { id },
-      relations: ['author'],
-    });
-  }
 }

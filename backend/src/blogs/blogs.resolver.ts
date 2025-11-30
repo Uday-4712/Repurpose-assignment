@@ -21,11 +21,6 @@ export class BlogsResolver {
     return await this.blogsService.findAll();
   }
 
-  @Query(() => Blog, { nullable: true })
-  async blog(@Args('id') id: number): Promise<Blog | undefined> {
-    return await this.blogsService.findOne(id);
-  }
-
   @Mutation(() => Blog)
   @UseGuards(JwtAuthGuard)
   async createBlog(

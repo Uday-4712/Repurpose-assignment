@@ -37,8 +37,4 @@ export class UsersService {
   async findOne(id: number): Promise<User | undefined> {
     return await this.usersRepository.findOne({ where: { id } });
   }
-
-  async findAll(): Promise<User[]> {
-    return await this.usersRepository.find();
-  }
 }
